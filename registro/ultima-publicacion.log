@@ -1,15 +1,19 @@
-fecha: 2026-11-30T11:35:53Z
-commit: 98cdf412b3bfba0e808ff48982d55945ccc9971b
-evento: schedule
+fecha: 2026-11-30T13:20:21Z
+commit: d9f4789b102ba7de1d71994a2d4bba9cf358a518
+evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/46410761434
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/46427338456
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: --pendientes
+Argumentos: content/blog/seo-local/categorias-de-la-ficha-de-google-como-elegir-la-principal-y-las-secundarias.md 
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-Pendientes encontradas: 0
-Nada que publicar.
+  + imagen subida: categorias-de-la-ficha-de-google-como-elegir-la-principal-y-las-secundarias.png (id 904)
+content/blog/seo-local/categorias-de-la-ficha-de-google-como-elegir-la-principal-y-las-secundarias.md: post creada (future) id=905 https://www.ubicaweb.com/?p=905
+Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Entradas publicadas: 133
+Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
