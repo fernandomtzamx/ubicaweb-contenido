@@ -1,8 +1,8 @@
-fecha: 2026-11-29T21:50:41Z
-commit: 1ec48d4ef28b8428c87a515e6a35058ebea51e89
+fecha: 2026-11-30T11:35:53Z
+commit: 98cdf412b3bfba0e808ff48982d55945ccc9971b
 evento: schedule
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/46314374654
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/46410761434
 ---
 WP_URL: presente
 WP_USER: presente
