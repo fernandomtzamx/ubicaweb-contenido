@@ -1,20 +1,15 @@
-fecha: 2026-12-02T13:16:52Z
-commit: 6c2d0103e0e6f6a8def92a2b797b656eba4fb16a
-evento: push
+fecha: 2026-12-03T00:29:20Z
+commit: 9c27c8ed0dd91abb711b6022e7b5cae7ddb72e02
+evento: schedule
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/46889740415
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/47003649711
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: content/blog/marketing/manual-de-marketing-para-franquicias-que-debe-incluir.md 
+Argumentos: --pendientes
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: manual de marketing
-  + imagen subida: manual-de-marketing-para-franquicias-que-debe-incluir.png (id 907)
-content/blog/marketing/manual-de-marketing-para-franquicias-que-debe-incluir.md: post creada (future) id=908 https://www.ubicaweb.com/?p=908
-Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
-Métodos de autenticación anunciados: application-passwords
-Entradas publicadas: 134
-Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
+Pendientes encontradas: 0
+Nada que publicar.
