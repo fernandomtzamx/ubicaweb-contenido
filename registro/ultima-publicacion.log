@@ -1,21 +1,15 @@
-fecha: 2026-12-04T20:20:51Z
-commit: 77931d24422b92eb09a4d911888c28ba2d9f4418
-evento: push
+fecha: 2026-12-04T22:03:35Z
+commit: 1b33dfd52f2dd65c51960197782a9cb43aa5fc8f
+evento: schedule
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/47417552172
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/47434507635
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: content/blog/marketing/guia-de-marketing-digital-para-franquicias-en-mexico.md 
+Argumentos: --pendientes
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: marketing digital
-  + etiqueta creada: guía
-  + imagen subida: guia-de-marketing-digital-para-franquicias-en-mexico.png (id 910)
-content/blog/marketing/guia-de-marketing-digital-para-franquicias-en-mexico.md: post creada (publish) id=911 https://www.ubicaweb.com/guia-de-marketing-digital-para-franquicias-en-mexico/
-Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
-Métodos de autenticación anunciados: application-passwords
-Entradas publicadas: 136
-Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
+Pendientes encontradas: 0
+Nada que publicar.
