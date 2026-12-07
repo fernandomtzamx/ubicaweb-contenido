@@ -1,15 +1,21 @@
-fecha: 2026-12-07T11:33:58Z
-commit: 0439dde214f738814e578365cb1d780a7b94bc66
-evento: schedule
+fecha: 2026-12-07T13:16:31Z
+commit: f83be4bd40446a8b7d539c29d8c49d49407f5304
+evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/47811334818
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/47828728368
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: --pendientes
+Argumentos: content/blog/publicidad/anuncios-en-google-maps-como-aparecer-con-el-pin-morado.md 
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-Pendientes encontradas: 0
-Nada que publicar.
+  + etiqueta creada: recursos de ubicación
+  + etiqueta creada: performance max
+  + imagen subida: anuncios-en-google-maps-como-aparecer-con-el-pin-morado.png (id 914)
+content/blog/publicidad/anuncios-en-google-maps-como-aparecer-con-el-pin-morado.md: post creada (future) id=915 https://www.ubicaweb.com/?p=915
+Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Entradas publicadas: 136
+Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
