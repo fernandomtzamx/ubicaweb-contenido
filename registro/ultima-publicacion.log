@@ -1,15 +1,21 @@
-fecha: 2026-12-16T07:01:53Z
-commit: bb9e741a22995949f34fa43a29643b71d998c4ac
-evento: schedule
+fecha: 2026-12-16T13:16:14Z
+commit: dd9777dea8d383bc256d721fc766a0d564dc357c
+evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/49739984745
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/49805442083
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: --pendientes
+Argumentos: content/blog/marketing/como-competir-con-cadenas-grandes-siendo-un-negocio-local.md 
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-Pendientes encontradas: 0
-Nada que publicar.
+  + etiqueta creada: cadenas regionales
+  + etiqueta creada: competencia
+  + imagen subida: como-competir-con-cadenas-grandes-siendo-un-negocio-local.png (id 932)
+content/blog/marketing/como-competir-con-cadenas-grandes-siendo-un-negocio-local.md: post creada (future) id=933 https://www.ubicaweb.com/?p=933
+Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Entradas publicadas: 139
+Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
