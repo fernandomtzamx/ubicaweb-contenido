@@ -33,7 +33,7 @@ Generado con `scripts/calendario.py`. 126 entradas, dos por semana (martes y jue
 | 16 | 2026-12-10 | SEO local | seo-local-para-franquicias | Fichas duplicadas y sucursales cerradas: cómo limpiar el mapa de tu marca | fichas-duplicadas-y-sucursales-cerradas-como-limpiar-el-mapa-de-tu-marca | ✅ |
 | 17 | 2026-12-15 | Marketing para franquicias | marketing-digital-para-franquicias | Cómo convencer a un franquiciatario de invertir en marketing local | como-convencer-a-un-franquiciatario-de-invertir-en-marketing-local | ✅ |
 | 18 | 2026-12-17 | Marketing para negocios locales | marketing-digital-para-franquicias | Cómo competir con cadenas grandes siendo un negocio local | como-competir-con-cadenas-grandes-siendo-un-negocio-local | ✅ |
-| 19 | 2026-12-22 | SEO local | seo-local-para-franquicias | Cómo pedir reseñas en una sucursal sin violar las reglas de Google | como-pedir-resenas-en-una-sucursal-sin-violar-las-reglas-de-google |  |
+| 19 | 2026-12-22 | SEO local | seo-local-para-franquicias | Cómo pedir reseñas en una sucursal sin violar las reglas de Google | como-pedir-resenas-en-una-sucursal-sin-violar-las-reglas-de-google | ✅ |
 | 20 | 2026-12-24 | Marketing para franquicias | marketing-digital-para-franquicias | Métricas de marketing por sucursal: el tablero que ve el director | metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director |  |
 | 21 | 2026-12-29 | Marketing para negocios locales | sitios-web-para-franquicias | Página de contacto que convierte: mapa, WhatsApp y horario | pagina-de-contacto-que-convierte-mapa-whatsapp-y-horario |  |
 | 22 | 2026-12-31 | SEO local | seo-local-para-franquicias | Responder reseñas negativas: guion para gerentes de sucursal | responder-resenas-negativas-guion-para-gerentes-de-sucursal |  |
