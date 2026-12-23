@@ -1,16 +1,20 @@
-fecha: 2026-12-23T08:58:01Z
-commit: 264c3b3bf6e8b9bbde4559369ffe0165e9af9b76
-evento: schedule
-resultado: failure
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/51290297728
+fecha: 2026-12-23T13:15:51Z
+commit: e753f893baa8616fcb3e939d99b26542eaeb5e8d
+evento: push
+resultado: success
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/51341367273
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: --pendientes
-Reintento 1/3 de GET /wp-json/ en 60 s (respuesta sin JSON o error de red)
-Reintento 2/3 de GET /wp-json/ en 180 s (respuesta sin JSON o error de red)
-Reintento 3/3 de GET /wp-json/ en 360 s (respuesta sin JSON o error de red)
+Argumentos: content/blog/marketing/metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director.md 
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
-Aviso: /wp-json/ no devolvió JSON
-DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="zgCATkY37yXKR60XdtKP1w==">\n      (function(){\n '
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: tablero
+  + imagen subida: metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director.png (id 938)
+content/blog/marketing/metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director.md: post creada (future) id=939 https://www.ubicaweb.com/?p=939
+Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Entradas publicadas: 141
+Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
