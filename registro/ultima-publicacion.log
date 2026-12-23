@@ -1,20 +1,15 @@
-fecha: 2026-12-23T13:15:51Z
-commit: e753f893baa8616fcb3e939d99b26542eaeb5e8d
-evento: push
+fecha: 2026-12-23T13:16:24Z
+commit: 69eebc151e5b887d181bed24d628b056ecffafaf
+evento: workflow_dispatch
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/51341367273
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/51341504375
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: content/blog/marketing/metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director.md 
+Argumentos: --pendientes
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: tablero
-  + imagen subida: metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director.png (id 938)
-content/blog/marketing/metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director.md: post creada (future) id=939 https://www.ubicaweb.com/?p=939
-Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
-Métodos de autenticación anunciados: application-passwords
-Entradas publicadas: 141
-Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
+Pendientes encontradas: 0
+Nada que publicar.
