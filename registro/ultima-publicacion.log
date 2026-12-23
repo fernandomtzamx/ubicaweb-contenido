@@ -1,8 +1,8 @@
-fecha: 2026-12-23T13:16:24Z
-commit: 69eebc151e5b887d181bed24d628b056ecffafaf
-evento: workflow_dispatch
+fecha: 2026-12-23T19:59:52Z
+commit: 5b3f6206305ba4a229773ae1c92a3512cace0ea6
+evento: schedule
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/51341504375
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/51425220087
 ---
 WP_URL: presente
 WP_USER: presente
