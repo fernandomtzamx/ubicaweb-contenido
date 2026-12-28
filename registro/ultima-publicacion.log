@@ -1,15 +1,22 @@
-fecha: 2026-12-28T09:49:43Z
-commit: edf965867704e89e92bc63fb206a2132b9c384ec
-evento: schedule
+fecha: 2026-12-28T13:16:50Z
+commit: 7267eecc83886dd6cb620cc4c91db834b726fd4c
+evento: push
 resultado: success
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/52269665166
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/52302912906
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: --pendientes
+Argumentos: content/blog/sitios-web/pagina-de-contacto-que-convierte-mapa-whatsapp-y-horario.md 
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-Pendientes encontradas: 0
-Nada que publicar.
+  + etiqueta creada: página de contacto
+  + etiqueta creada: WhatsApp Business
+  + etiqueta creada: horario
+  + imagen subida: pagina-de-contacto-que-convierte-mapa-whatsapp-y-horario.png (id 942)
+content/blog/sitios-web/pagina-de-contacto-que-convierte-mapa-whatsapp-y-horario.md: post creada (future) id=943 https://www.ubicaweb.com/?p=943
+Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Entradas publicadas: 142
+Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
