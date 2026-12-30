@@ -36,7 +36,7 @@ Generado con `scripts/calendario.py`. 126 entradas, dos por semana (martes y jue
 | 19 | 2026-12-22 | SEO local | seo-local-para-franquicias | Cómo pedir reseñas en una sucursal sin violar las reglas de Google | como-pedir-resenas-en-una-sucursal-sin-violar-las-reglas-de-google | ✅ |
 | 20 | 2026-12-24 | Marketing para franquicias | marketing-digital-para-franquicias | Métricas de marketing por sucursal: el tablero que ve el director | metricas-de-marketing-por-sucursal-el-tablero-que-ve-el-director | ✅ |
 | 21 | 2026-12-29 | Marketing para negocios locales | sitios-web-para-franquicias | Página de contacto que convierte: mapa, WhatsApp y horario | pagina-de-contacto-que-convierte-mapa-whatsapp-y-horario | ✅ |
-| 22 | 2026-12-31 | SEO local | seo-local-para-franquicias | Responder reseñas negativas: guion para gerentes de sucursal | responder-resenas-negativas-guion-para-gerentes-de-sucursal |  |
+| 22 | 2026-12-31 | SEO local | seo-local-para-franquicias | Responder reseñas negativas: guion para gerentes de sucursal | responder-resenas-negativas-guion-para-gerentes-de-sucursal | ✅ |
 | 23 | 2027-01-05 | Marketing para franquicias | marketing-digital-para-franquicias | Marketing de temporada en franquicias: Buen Fin, Navidad y regreso a clases | marketing-de-temporada-en-franquicias-buen-fin-navidad-y-regreso-a-clases |  |
 | 24 | 2027-01-07 | Marketing para negocios locales | publicidad-digital-para-franquicias | Meta Ads para negocios locales: radio, presupuesto y creativos | meta-ads-para-negocios-locales-radio-presupuesto-y-creativos |  |
 | 25 | 2027-01-12 | SEO local | seo-local-para-franquicias | Local pack: qué es y cómo entrar en los tres primeros resultados | local-pack-que-es-y-como-entrar-en-los-tres-primeros-resultados |  |
