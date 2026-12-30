@@ -1,16 +1,20 @@
-fecha: 2026-12-30T09:30:44Z
-commit: 37bc694e973b81f3e1d5eb5d43e6cd5b2430c0c6
-evento: schedule
-resultado: failure
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/52720016331
+fecha: 2026-12-30T13:21:02Z
+commit: 19cce52db578cfada98e179deecc9358fea7aea7
+evento: push
+resultado: success
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/52758568244
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Argumentos: --pendientes
-Reintento 1/3 de GET /wp-json/ en 60 s (respuesta sin JSON o error de red)
-Reintento 2/3 de GET /wp-json/ en 180 s (respuesta sin JSON o error de red)
-Reintento 3/3 de GET /wp-json/ en 360 s (respuesta sin JSON o error de red)
+Argumentos: content/blog/seo-local/responder-resenas-negativas-guion-para-gerentes-de-sucursal.md 
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
-Aviso: /wp-json/ no devolvió JSON
-DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ydzWcuHyJCVrdbhpy/4zkw==">\n      (function(){\n '
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: reseñas negativas
+  + imagen subida: responder-resenas-negativas-guion-para-gerentes-de-sucursal.png (id 945)
+content/blog/seo-local/responder-resenas-negativas-guion-para-gerentes-de-sucursal.md: post creada (future) id=946 https://www.ubicaweb.com/?p=946
+Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Entradas publicadas: 143
+Listado diccionario-seo-local: id=502 https://www.ubicaweb.com/diccionario-seo-local/
