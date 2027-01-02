@@ -1,16 +1,15 @@
-fecha: 2027-01-02T09:20:12Z
-commit: 6d9bdc059fa120d747dd7554211a4daff06fa729
-evento: schedule
-resultado: failure
-run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/53276488625
+fecha: 2027-01-02T13:14:20Z
+commit: c1945ac6c8a99c023504165b4bfc9efe509032f8
+evento: workflow_dispatch
+resultado: success
+run: https://github.com/fernandomtzamx/ubicaweb-contenido/actions/runs/53302340776
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
 Argumentos: --pendientes
-Reintento 1/3 de GET /wp-json/ en 60 s (respuesta sin JSON o error de red)
-Reintento 2/3 de GET /wp-json/ en 180 s (respuesta sin JSON o error de red)
-Reintento 3/3 de GET /wp-json/ en 360 s (respuesta sin JSON o error de red)
 Endpoint: https://www.ubicaweb.com/wp-json/ (HTTP 200)
-Aviso: /wp-json/ no devolvió JSON
-DIAGNÓSTICO: el servidor respondió 200 sin JSON (posible bloqueo o caché). server=openresty/1.31.1.1 | inicio: '<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="pLKL0a6Nya2fclXOyogcSg==">\n      (function(){\n '
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+Pendientes encontradas: 0
+Nada que publicar.
